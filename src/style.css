@@ -1,0 +1,55 @@
+/* Style général */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; color: #333; line-height: 1.6; }
+
+/* En-tête */
+header { background: white; border-bottom: 3px solid #a6d900; }
+.barre { max-width: 1100px; margin: auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.barre img { width: 210px; }
+nav { display: flex; gap: 22px; flex-wrap: wrap; }
+nav a { color: #10143e; text-decoration: none; font-size: 14px; }
+nav a:hover { color: #7ca900; }
+
+/* Première section */
+.accueil { background: #f3f7f8; padding: 90px 20px; text-align: center; }
+.accueil h1 { color: #10143e; font-size: 38px; margin-bottom: 10px; }
+.accueil h2 { color: #7ca900; font-size: 22px; font-weight: normal; }
+.accueil p { max-width: 650px; margin: 20px auto 28px; }
+.bouton { display: inline-block; padding: 11px 20px; background: #10143e; color: white; text-decoration: none; border-radius: 4px; }
+.bouton:hover { background: #29336e; }
+
+/* Sections */
+.section { max-width: 1050px; margin: auto; padding: 60px 25px; }
+.titre { text-align: center; color: #10143e; font-size: 28px; margin-bottom: 8px; }
+.trait { width: 55px; height: 3px; background: #a6d900; margin: 0 auto 30px; }
+.section > p { max-width: 900px; margin: 15px auto; }
+.encadre { background: #f3f7e9; border-left: 4px solid #a6d900; padding: 18px 22px; margin-top: 25px; }
+.encadre h3, article h3, .bloc h3 { color: #10143e; margin-top: 0; }
+.encadre p { margin-bottom: 0; }
+.gris { max-width: none; background: #f6f8f9; padding-left: max(25px, calc((100% - 1000px) / 2)); padding-right: max(25px, calc((100% - 1000px) / 2)); }
+.centre { text-align: center; margin-bottom: 28px !important; }
+.grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+article, .bloc { background: white; border: 1px solid #e3e7e9; padding: 20px; border-radius: 4px; }
+article p { color: #666; font-size: 14px; margin-bottom: 0; }
+.bloc { margin: 18px 0; }
+.bloc li, .encadre li { margin: 7px 0; }
+.etapes { grid-template-columns: repeat(4, 1fr); margin-top: 25px; }
+.etapes article h3 { color: #7ca900; font-size: 16px; }
+
+/* Contact et pied de page */
+.contact { background: #10143e; color: white; text-align: center; padding: 50px 20px; }
+.contact h2 { font-size: 28px; }
+.contact a { color: #b9e34d; font-weight: bold; }
+footer { background: #0b0e30; color: #d5d8e2; text-align: center; padding: 25px 15px; font-size: 12px; }
+footer img { width: 180px; background: white; padding: 5px; }
+
+@media (max-width: 700px) {
+  .barre { justify-content: center; }
+  nav { justify-content: center; gap: 12px; padding: 12px 0 5px; }
+  nav a { font-size: 13px; }
+  .accueil { padding: 65px 20px; }
+  .accueil h1 { font-size: 30px; }
+  .grille, .etapes { grid-template-columns: 1fr; }
+  .section { padding-top: 45px; padding-bottom: 45px; }
+}
